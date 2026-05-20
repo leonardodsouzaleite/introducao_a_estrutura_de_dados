@@ -116,3 +116,4 @@ gcc <caminho>/arquivo.c -o programa -lm
 > **Autores:** Waldemar Celes, Renato Cerqueira, José Lucas Rangel  
 > **Editora:** Campus/SBC  
 > **Seções cobertas:** Exercícios — Seção 1 (Funções simples)
+# introducao_a_estrutura_de_dados
